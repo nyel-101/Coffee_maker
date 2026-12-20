@@ -6,6 +6,7 @@ A project repository for Coffee_maker.
 
 - `Coffee_maker.py`
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 
